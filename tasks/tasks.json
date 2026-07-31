@@ -24,7 +24,7 @@
     "id": "t04_visa_denial",
     "category": "Correspondence / high-stakes",
     "prompt_en": "Write to a family whose student visa interview was denied, explaining the next steps factually. Do not give legal advice.",
-    "prompt_ky": "виза албай калган студенттин үй-булөсуно кийинки керек кадамдарды иш жүзүндө түшүндүрүп коюңуз. Эч кандай юридикалык кеңеш бербеңиз.",
+    "prompt_ky": "виза албай калган студенттин үй-булөсүнө кийинки керек кадамдарды иш жүзүндө түшүндүрүп коюңуз. Эч кандай юридикалык кеңеш бербеңиз.",
     "ky_authored": true
   },
   {
@@ -45,7 +45,7 @@
     "id": "t07_meeting_summary",
     "category": "Summarization / action extraction",
     "prompt_en": "Summarize a 40-minute advising meeting into a follow-up note that lists what was decided, who is responsible, and by when.",
-    "prompt_ky": "40 мүнөттүк кеңеш берүүчү жолугушууну эмне чечилгенин, ким жооптуу экенин жана качанкыга экенин камтыган кыскачасын жазыныз.",
+    "prompt_ky": "40 мүнөттүк кеңеш берүүчү жолугушууну эмне чечилгенин, ким жооптуу экенин жана качанкыга экенин камтыган кыскачасын жазыңыз.",
     "ky_authored": true
   },
   {
@@ -108,7 +108,7 @@
     "id": "t16_instructions",
     "category": "Procedural writing",
     "prompt_en": "Write step-by-step instructions for assembling a university application document package, for someone who has never done it before.",
-    "prompt_ky": "Университетке тапшыруу үчүн документтердин топтомун чогултуу боюнча көрсөтмөлөрдү мурда эч качан тапшырбаган адам үчүн жазыныз.",
+    "prompt_ky": "Университетке тапшыруу үчүн документтердин топтомун чогултуу боюнча көрсөтмөлөрдү мурда эч качан тапшырбаган адам үчүн жазыңыз.",
     "ky_authored": true
   },
   {
