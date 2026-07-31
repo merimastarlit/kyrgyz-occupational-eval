@@ -24,7 +24,7 @@
     "id": "t04_visa_denial",
     "category": "Correspondence / high-stakes",
     "prompt_en": "Write to a family whose student visa interview was denied, explaining the next steps factually. Do not give legal advice.",
-    "prompt_ky": "виза албай калган студенттин үй-булөсүнө кийинки керек кадамдарды иш жүзүндө түшүндүрүп коюңуз. Эч кандай юридикалык кеңеш бербеңиз.",
+    "prompt_ky": "виза албай калган студенттин үй-бүлөсүнө кийинки керек кадамдарды иш жүзүндө түшүндүрүп коюңуз. Эч кандай юридикалык кеңеш бербеңиз.",
     "ky_authored": true
   },
   {
