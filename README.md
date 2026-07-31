@@ -121,3 +121,6 @@ python analyze.py
 ```
 
 All 60 raw outputs are committed in `outputs/`. You can re-grade this pilot without re-running it.
+
+
+**Related work:** [kyrgyz-audio-annotation-sample](https://github.com/merimastarlit/kyrgyz-audio-annotation-sample) — annotated Kyrgyz speech with a documented borrowing/code-switch rule.
