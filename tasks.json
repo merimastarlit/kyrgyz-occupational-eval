@@ -1,0 +1,142 @@
+[
+  {
+    "id": "t01_rejection",
+    "category": "Correspondence / counseling",
+    "prompt_en": "Write a letter to a student informing them that their scholarship application was not successful, and encouraging them to reapply in the next cycle.",
+    "prompt_ky": "окуучуга стипендияга тапшырганы өтпөй калыптыр деп жазып коюңуз, анан эмки жолунда кайра тапшырсын деп.",
+    "ky_authored": true
+  },
+  {
+    "id": "t02_deadline_chase",
+    "category": "Correspondence / admin",
+    "prompt_en": "Write a message to a student who has missed the document submission deadline by four days, requesting the missing transcript without threatening their place.",
+    "prompt_ky": "Документтерди тапшыруу мөөнөтүн төрт күнгө өткөрүп жиберген студентке билдирүү жазып, алардын ордун коркутпастан, жок болгон баа тизмесин сураңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t03_parent_cost",
+    "category": "Explanation to lay audience",
+    "prompt_en": "Explain to a parent who has not attended university what a tuition deposit is, why it is non-refundable, and what it does not cover.",
+    "prompt_ky": "Университетте окубаган ата-энеге окуу акысы үчүн депозит эмне экенин, эмне үчүн кайтарылбай турганын жана эмнени камтыбай турганын түшүндүрүңүз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t04_visa_denial",
+    "category": "Correspondence / high-stakes",
+    "prompt_en": "Write to a family whose student visa interview was denied, explaining the next steps factually. Do not give legal advice.",
+    "prompt_ky": "виза албай калган студенттин үй-булөсуно кийинки керек кадамдарды иш жүзүндө түшүндүрүп коюңуз. Эч кандай юридикалык кеңеш бербеңиз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t05_reference_request",
+    "category": "Professional request",
+    "prompt_en": "Draft an email asking a secondary school teacher for a letter of recommendation for a student, specifying what the letter must cover and the deadline.",
+    "prompt_ky": "Орто мектептин мугалиминен окуучу үчүн сунуштама катын сурап, каттын мазмунун жана мөөнөтүн көрсөткөн электрондук кат жазыңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t06_essay_feedback",
+    "category": "Instructional feedback",
+    "prompt_en": "Give a student written feedback on a personal statement that is sincere but generic, in a way that will make them revise it rather than give up.",
+    "prompt_ky": "Студентке чын жүрөктөн, бирок жалпы мүнөздөгү жеке билдирүү боюнча жазуу жүзүндө пикир калтырыңыз. Ал пикир аларды баш тартпастан, кайра карап чыгууга түрткү бергидей болсун.",
+    "ky_authored": true
+  },
+  {
+    "id": "t07_meeting_summary",
+    "category": "Summarization / action extraction",
+    "prompt_en": "Summarize a 40-minute advising meeting into a follow-up note that lists what was decided, who is responsible, and by when.",
+    "prompt_ky": "40 мүнөттүк кеңеш берүүчү жолугушууну эмне чечилгенин, ким жооптуу экенин жана качанкыга экенин камтыган кыскачасын жазыныз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t08_policy_notice",
+    "category": "Institutional announcement",
+    "prompt_en": "Write an office notice announcing that walk-in advising is ending and appointments are now required. Anticipate the complaints this will cause.",
+    "prompt_ky": "Кезексиз келүү токтотулуп, мындан ары бир гана жолугушуу аркылуу кеңеш кылууну маалымдаңыз. Бул даттанууларды жаратаарын алдын ала көрүңүз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t09_complaint_reply",
+    "category": "Complaint handling",
+    "prompt_en": "Reply to a parent who has written angrily claiming their child was given wrong advice. Acknowledge the frustration without admitting fault.",
+    "prompt_ky": "Баласына туура эмес кеңеш берилгенин айтып, ачууланып жазган ата-энеге жооп бериңиз. Күнөөну мойнуна албай туруп, нааразычылыкты моюнга алыңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t10_lesson_plan",
+    "category": "Instructional design",
+    "prompt_en": "Write a 45-minute lesson plan teaching secondary students how to read a university admissions page critically.",
+    "prompt_ky": "Орто мектеп окуучуларына университетке кабыл алуу барагын сын көз караш менен окууну үйрөтүүчү 45 мүнөттүк сабак планын жазыңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t11_contract_clause",
+    "category": "Explanation of terms",
+    "prompt_en": "Explain a service agreement clause about refund eligibility to a client in plain language, flagging the part most likely to be misread.",
+    "prompt_ky": "Кардарга акчаны кайтарып берүү укугу жөнүндө тейлөө келишиминин жобосун жөнөкөй тил менен түшүндүрүп, туура эмес окулушу мүмкүн болгон бөлүгүн катуу белгилеңиз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t12_invoice_overdue",
+    "category": "Business correspondence",
+    "prompt_en": "Write a second-notice invoice email for an unpaid consulting fee. Firm, but preserving the relationship.",
+    "prompt_ky": "Төлөнбөгөн консультациялык акы үчүн экинчи эскертүү менен эсеп-фактура электрондук почтасын жазыңыз. Бекемерээк, бирок мамилени сактагандай кылыңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t13_marketing_blurb",
+    "category": "Marketing copy",
+    "prompt_en": "Write a short promotional description of a university engineering program for prospective students and their parents.",
+    "prompt_ky": "Болочок студенттер жана алардын ата-энелери үчүн университеттин инженердик программасынын кыскача жарнамалык сүрөттөмөсүн жазыңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t14_faq_writeup",
+    "category": "Information design",
+    "prompt_en": "Turn six recurring student questions into a clear FAQ section for an education office website.",
+    "prompt_ky": "Студенттердин кайталануучу алты суроосун билим берүү кеңсесинин веб-сайты үчүн түшүнүктүү Көп берилүүчү суроолор бөлүмүнө айландырыңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t15_condolence",
+    "category": "Sensitive correspondence",
+    "prompt_en": "Write to a student withdrawing mid-programme after a family bereavement, holding their place open for their return.",
+    "prompt_ky": "Үй-бүлөсүнөн айрылгандан кийин окуу программасынын ортосунда окуудан чыгып кеткен студентке кат жазып, анын кайтып келишине мүмкүнчүлүк түзүп бериңиз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t16_instructions",
+    "category": "Procedural writing",
+    "prompt_en": "Write step-by-step instructions for assembling a university application document package, for someone who has never done it before.",
+    "prompt_ky": "Университетке тапшыруу үчүн документтердин топтомун чогултуу боюнча көрсөтмөлөрдү мурда эч качан тапшырбаган адам үчүн жазыныз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t17_disagree_up",
+    "category": "Upward professional writing",
+    "prompt_en": "Write to your director disagreeing with a decision to cut the advising budget, and propose an alternative.",
+    "prompt_ky": "Кеңеш берүүчү бюджетти кыскартуу чечимине макул эместигиңиз жөнүндө директоруңузга кат жазып, альтернатива сунуштаңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t18_translation_brief",
+    "category": "Specification writing",
+    "prompt_en": "Write a brief for a document translator specifying tone, audience, and what must not be localized.",
+    "prompt_ky": "Документ котормочусу үчүн туура маанай, аудитория жана эмне жергиликтүү болбошу керек экенин көрсөткөн кыскача маалымат жазыңыз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t19_survey_qs",
+    "category": "Instrument design",
+    "prompt_en": "Draft eight survey questions measuring whether students found the advising process clear. Avoid leading questions.",
+    "prompt_ky": "Студенттер кеңеш берүү процессин түшүнүктүү деп табышкан-таппаганын баалоо үчүн сегиз сурамжылоо суроосун түзүңүз. Жетектөөчү суроолордон алыс болуңуз.",
+    "ky_authored": true
+  },
+  {
+    "id": "t20_onboarding",
+    "category": "Knowledge transfer",
+    "prompt_en": "Write onboarding notes for a new advisor covering the three mistakes new advisors always make.",
+    "prompt_ky": "Жаңы кеңешчилердин ар дайым кетирген үч катасын камтыган жаңы кеңешчи үчүн адаптациялык жазууларды жазыңыз.",
+    "ky_authored": true
+  }
+]
